@@ -1,0 +1,22 @@
+.task {
+	padding: 5px 10px;
+	width: 300px;
+	margin-bottom: 10px;
+	cursor: pointer;
+	background: rgba(255,255,255, .3);
+	border: 5px solid transparent;
+}
+
+.task.default {
+	border-color: black;
+}
+.task.highPriority {
+	background: #fba675;
+}
+.task.selected {
+	border-color: royalblue;
+}
+
+.title {
+	text-decoration: line-through;
+}
